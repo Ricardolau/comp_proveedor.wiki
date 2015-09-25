@@ -2,11 +2,10 @@
 
 Campos como:
 
- -Primer campo de ordenación--> pasar facebook
+- Crear un campo de Razon social...
+- Luego en campo usuario, ya tenemos que meterno a fondo con que muestre contacto....
+Es decir la intención es que un proveedor pueda tener varios contactos relacionados., por consecuencia que los muestre en enlaces los contactos que estan relacionados con el proveedor.
 
- -Segundo campo de ordenación --> Pasar twitter
-
- -Tercer campo de ordenación --> Pasar google
 
 # Guardar los datos enviados en formulario
 Crear un tabla en base datos. ( porque así tenemos constacia de que recibio email desde joomla.)
@@ -32,5 +31,5 @@ Crear un tabla en base datos. ( porque así tenemos constacia de que recibio ema
 
 ---	Observacion de REMITENTE:
 
-	Está campo debe cubrirlo el remitente cuando el mensaje es resuelto. Informando si fue correcto o que creé que realmente no esta bien resuelto.
+Está campo debe cubrirlo el remitente cuando el mensaje es resuelto. Informando si fue correcto o que creé que realmente no esta bien resuelto.
   
